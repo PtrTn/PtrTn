@@ -2,8 +2,11 @@
 
 Results-driven **back-end developer** specializing in building scalable, maintainable web applications with **PHP (Laravel, Symfony, Drupal)** and **C# (.NET Core)**. Experienced in applying **domain driven design (DDD)** and **test driven development (TDD)** to deliver reliable, production-ready software with focus on automated **quality assurance**.
 
-- 💬 **Ask me about:** Software architecture (DDD, CQRS, Event Sourcing), automated quality assurance & testing and scalable applications
-- 📫 **Contact:** [LinkedIn](https://www.linkedin.com/in/ptrton/)
+💬 **Ask me about:** Software architecture (DDD, CQRS, Event Sourcing), automated quality assurance & testing and scalable applications
+
+📫 **Links:** 
+- [LinkedIn](https://www.linkedin.com/in/ptrton/) 
+- [Stackoverflow](https://stackoverflow.com/users/ptrton)
 
 ---
 
