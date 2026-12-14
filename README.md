@@ -34,9 +34,13 @@ Results-driven **back-end developer** specializing in building scalable, maintai
 ---
 
 ### 🚀 Featured Projects
-
+Below are a few of my side projects to showcase my work, unfortunately I'm unable to show any proprietary software I've almost exclusively worked on during my carreer. 
 | Project | Overview | Stack & Architecture |
 | :--- | :--- | :--- |
 | **[OSRS Money Makers](https://github.com/PtrTn/osrs-money-makers)** | Calculates profit margins for [Oldschool Runescape](https://oldschool.runescape.com/) money makers that can be configured in a CMS back-end | `Symfony`, `Easyadmin`, `Doctinre`, `CLI commands`, `Gaming` |
 | **[Legion TD 2 strategist](https://github.com/PtrTn/legion-td2-app)** | Aids in finding the best counters to your opponent in [Legion TD 2](https://store.steampowered.com/app/469600/Legion_TD_2_Multiplayer_Tower_Defense/) | `Symfony`, `CLI command`, `Deployer`, `Twig`, `Gaming` |
 | **[NPM Audit proxy](https://github.com/PtrTn/audit-proxy)** | Provides a proxy registry for NPM audit commands, partially mitigating connectivity issues | `Symfony`, `Doctrine`, `CQRS`, `Tooling` |
+
+Feel free to browse my [other repositories](https://github.com/PtrTn?tab=repositories) as well
+
+*Disclaimer: these projects are intended as one-developer side projects and thus might be lacking in documentation, testing or contain proof of concept code only*
